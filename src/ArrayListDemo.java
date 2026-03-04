@@ -11,5 +11,8 @@ public class ArrayListDemo {
         list.add(10);   // duplicate allowed
 
         System.out.println(list);
+        
+        // jitendra branch add
+        
     }
 }
